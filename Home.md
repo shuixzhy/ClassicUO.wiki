@@ -10,4 +10,3 @@ ClassicUO 跨平台支持:
 * Linux
 * MacOS
 
-最新说明见[Wiki](https://gitee.com/shuix/ClassicUO/wikis)
