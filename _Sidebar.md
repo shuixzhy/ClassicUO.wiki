@@ -1,4 +1,24 @@
 * [简介](https://github.com/shuixzhy/ClassicUO/wiki)
-* 安装运行
-  [安装运行](https://github.com/shuixzhy/ClassicUO/wiki/%E5%AE%89%E8%A3%85%E8%BF%90%E8%A1%8C)
-  [多站点登录](https://github.com/shuixzhy/ClassicUO/wiki/%E5%A4%9A%E7%AB%99%E7%82%B9%E7%99%BB%E5%BD%95)
+* 运行
+  * [安装运行](https://github.com/shuixzhy/ClassicUO/wiki/%E5%AE%89%E8%A3%85%E8%BF%90%E8%A1%8C)
+
+  * [多站点登录](https://github.com/shuixzhy/ClassicUO/wiki/%E5%A4%9A%E7%AB%99%E7%82%B9%E7%99%BB%E5%BD%95)
+* [功能设置](https://github.com/shuixzhy/ClassicUO/wiki/%E6%A6%82%E8%BF%B0)
+  * [语言切换](https://github.com/shuixzhy/ClassicUO/wiki/%E8%AF%AD%E8%A8%80%E5%88%87%E6%8D%A2)
+  * [头顶姓名牌](https://github.com/shuixzhy/ClassicUO/wiki/%E5%A4%B4%E9%A1%B6%E5%A7%93%E5%90%8D%E7%89%8C)
+  * [隐藏系统](https://github.com/shuixzhy/ClassicUO/wiki/%E9%9A%90%E8%97%8F%E7%B3%BB%E7%BB%9F)
+  * [图标锚点系统](https://github.com/shuixzhy/ClassicUO/wiki/%E5%9B%BE%E6%A0%87%E9%94%9A%E7%82%B9%E7%B3%BB%E7%BB%9F)
+  * [画面缩放](https://github.com/shuixzhy/ClassicUO/wiki/%E7%94%BB%E9%9D%A2%E7%BC%A9%E6%94%BE)
+  * [计数器](https://github.com/shuixzhy/ClassicUO/wiki/%E8%AE%A1%E6%95%B0%E5%99%A8)
+  * [快速拖血](https://github.com/shuixzhy/ClassicUO/wiki/%E5%BF%AB%E9%80%9F%E6%8B%96%E8%A1%80)
+  * [自定义信息栏]()
+  * [聊天]()
+  * [背包缩放]()
+  * [宏的基本设置]()
+  * [宏命令详解]()
+* 特殊系统
+  * [自动拾取]()
+  * [自动买卖、补给、清空包]()
+  * [目标系统]()
+  * [物品类型使用]()
+  * [菜单点击宏]()
