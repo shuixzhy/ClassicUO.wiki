@@ -1,1 +1,0 @@
-最新说明详见[wiki](https://github.com/shuixzhy/ClassicUO/wiki)
