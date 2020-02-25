@@ -1,7 +1,6 @@
 * [简介](https://github.com/shuixzhy/ClassicUO/wiki)
 * 运行
   * [安装运行](https://github.com/shuixzhy/ClassicUO/wiki/%E5%AE%89%E8%A3%85%E8%BF%90%E8%A1%8C)
-
   * [多站点登录](https://github.com/shuixzhy/ClassicUO/wiki/%E5%A4%9A%E7%AB%99%E7%82%B9%E7%99%BB%E5%BD%95)
 * [功能设置](https://github.com/shuixzhy/ClassicUO/wiki/%E6%A6%82%E8%BF%B0)
   * [语言切换](https://github.com/shuixzhy/ClassicUO/wiki/%E8%AF%AD%E8%A8%80%E5%88%87%E6%8D%A2)
